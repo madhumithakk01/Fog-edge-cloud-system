@@ -1,0 +1,23 @@
+﻿{
+    "apiVersion":  "v3",
+    "statusCode":  200,
+    "event":  {
+                  "apiVersion":  "v3",
+                  "id":  "009b65c5-cb2e-4dfb-b6c2-b098741c7785",
+                  "deviceName":  "Random-Integer-Device",
+                  "profileName":  "Random-Integer-Device",
+                  "sourceName":  "Int32",
+                  "origin":  1775568799517774757,
+                  "readings":  [
+                                   {
+                                       "id":  "47eeeb82-6280-4aa8-9838-4d1d624f150b",
+                                       "origin":  1775568799517774757,
+                                       "deviceName":  "Random-Integer-Device",
+                                       "resourceName":  "Int32",
+                                       "profileName":  "Random-Integer-Device",
+                                       "valueType":  "Int32",
+                                       "value":  "12345"
+                                   }
+                               ]
+              }
+}

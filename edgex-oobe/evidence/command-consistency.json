@@ -1,0 +1,101 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:23:31.8786367+05:30",
+    "deviceName":  "Random-Integer-Device",
+    "iterations":  10,
+    "matchCount":  10,
+    "matchRatePercent":  100,
+    "averageWriteMs":  240.65,
+    "averageReadMs":  17.61,
+    "records":  [
+                    {
+                        "iteration":  1,
+                        "targetValue":  1037,
+                        "observedValue":  1037,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  2275.74,
+                        "readMs":  22.11
+                    },
+                    {
+                        "iteration":  2,
+                        "targetValue":  1074,
+                        "observedValue":  1074,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  12.55,
+                        "readMs":  36.23
+                    },
+                    {
+                        "iteration":  3,
+                        "targetValue":  1111,
+                        "observedValue":  1111,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  14.95,
+                        "readMs":  12.42
+                    },
+                    {
+                        "iteration":  4,
+                        "targetValue":  1148,
+                        "observedValue":  1148,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  14.59,
+                        "readMs":  12.46
+                    },
+                    {
+                        "iteration":  5,
+                        "targetValue":  1185,
+                        "observedValue":  1185,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  15.2,
+                        "readMs":  12.49
+                    },
+                    {
+                        "iteration":  6,
+                        "targetValue":  1222,
+                        "observedValue":  1222,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  18.81,
+                        "readMs":  13.38
+                    },
+                    {
+                        "iteration":  7,
+                        "targetValue":  1259,
+                        "observedValue":  1259,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  14.64,
+                        "readMs":  13.25
+                    },
+                    {
+                        "iteration":  8,
+                        "targetValue":  1296,
+                        "observedValue":  1296,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  13.63,
+                        "readMs":  12.89
+                    },
+                    {
+                        "iteration":  9,
+                        "targetValue":  1333,
+                        "observedValue":  1333,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  13.68,
+                        "readMs":  17.54
+                    },
+                    {
+                        "iteration":  10,
+                        "targetValue":  1370,
+                        "observedValue":  1370,
+                        "matched":  true,
+                        "writeStatusCode":  200,
+                        "writeMs":  12.74,
+                        "readMs":  23.38
+                    }
+                ]
+}

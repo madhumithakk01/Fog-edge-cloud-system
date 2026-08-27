@@ -1,0 +1,187 @@
+﻿{
+    "apiVersion":  "v3",
+    "statusCode":  200,
+    "totalCount":  1677,
+    "events":  [
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "05c06e14-5587-4d1c-8ab6-4980ae5bcdca",
+                       "deviceName":  "Random-Integer-Device",
+                       "profileName":  "Random-Integer-Device",
+                       "sourceName":  "Int32",
+                       "origin":  1775569113736147500,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569113736147500,
+                                            "deviceName":  "Random-Integer-Device",
+                                            "resourceName":  "Int32",
+                                            "profileName":  "Random-Integer-Device",
+                                            "valueType":  "Int32",
+                                            "value":  "12345"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "25aafc07-6532-44d4-96f7-608429e4986e",
+                       "deviceName":  "Random-Integer-Device",
+                       "profileName":  "Random-Integer-Device",
+                       "sourceName":  "Int64",
+                       "origin":  1775569113736036400,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569113736036400,
+                                            "deviceName":  "Random-Integer-Device",
+                                            "resourceName":  "Int64",
+                                            "profileName":  "Random-Integer-Device",
+                                            "valueType":  "Int64",
+                                            "value":  "-593387022513893256"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "d265cebe-037e-40c4-89d3-e70a4fcb752d",
+                       "deviceName":  "Random-Integer-Device",
+                       "profileName":  "Random-Integer-Device",
+                       "sourceName":  "Int8",
+                       "origin":  1775569113735853600,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569113735853600,
+                                            "deviceName":  "Random-Integer-Device",
+                                            "resourceName":  "Int8",
+                                            "profileName":  "Random-Integer-Device",
+                                            "valueType":  "Int8",
+                                            "value":  "-118"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "d12ce06d-ab4c-4332-b2f6-266a003f0ce6",
+                       "deviceName":  "Random-Integer-Device",
+                       "profileName":  "Random-Integer-Device",
+                       "sourceName":  "Int16",
+                       "origin":  1775569113735835600,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569113735835600,
+                                            "deviceName":  "Random-Integer-Device",
+                                            "resourceName":  "Int16",
+                                            "profileName":  "Random-Integer-Device",
+                                            "valueType":  "Int16",
+                                            "value":  "14409"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "670b46eb-4b7e-4042-abbb-53269bb414f0",
+                       "deviceName":  "Random-Boolean-Device",
+                       "profileName":  "Random-Boolean-Device",
+                       "sourceName":  "Bool",
+                       "origin":  1775569107888231200,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569107888231200,
+                                            "deviceName":  "Random-Boolean-Device",
+                                            "resourceName":  "Bool",
+                                            "profileName":  "Random-Boolean-Device",
+                                            "valueType":  "Bool",
+                                            "value":  "false"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "f726c5c8-788f-4b60-be50-81cf259a2517",
+                       "deviceName":  "Random-Float-Device",
+                       "profileName":  "Random-Float-Device",
+                       "sourceName":  "Float64",
+                       "origin":  1775569098021918200,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569098021918200,
+                                            "deviceName":  "Random-Float-Device",
+                                            "resourceName":  "Float64",
+                                            "profileName":  "Random-Float-Device",
+                                            "valueType":  "Float64",
+                                            "value":  "-1.2850969931059638e+308"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "648fe6a1-9572-40df-82d8-137733e1f69d",
+                       "deviceName":  "Random-Float-Device",
+                       "profileName":  "Random-Float-Device",
+                       "sourceName":  "Float32",
+                       "origin":  1775569098021799400,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569098021799400,
+                                            "deviceName":  "Random-Float-Device",
+                                            "resourceName":  "Float32",
+                                            "profileName":  "Random-Float-Device",
+                                            "valueType":  "Float32",
+                                            "value":  "1.0277635e+37"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "6776e7cc-c992-4be3-b93d-97515f74a9f6",
+                       "deviceName":  "Random-UnsignedInteger-Device",
+                       "profileName":  "Random-UnsignedInteger-Device",
+                       "sourceName":  "Uint16",
+                       "origin":  1775569097973373700,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569097973373700,
+                                            "deviceName":  "Random-UnsignedInteger-Device",
+                                            "resourceName":  "Uint16",
+                                            "profileName":  "Random-UnsignedInteger-Device",
+                                            "valueType":  "Uint16",
+                                            "value":  "19907"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "a16dd340-c53f-40ad-afad-412baf825be6",
+                       "deviceName":  "Random-UnsignedInteger-Device",
+                       "profileName":  "Random-UnsignedInteger-Device",
+                       "sourceName":  "Uint32",
+                       "origin":  1775569097973328100,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569097973328100,
+                                            "deviceName":  "Random-UnsignedInteger-Device",
+                                            "resourceName":  "Uint32",
+                                            "profileName":  "Random-UnsignedInteger-Device",
+                                            "valueType":  "Uint32",
+                                            "value":  "3652058146"
+                                        }
+                                    ]
+                   },
+                   {
+                       "apiVersion":  "v3",
+                       "id":  "c5d982fe-b4d0-479d-abb9-713603275b0d",
+                       "deviceName":  "Random-UnsignedInteger-Device",
+                       "profileName":  "Random-UnsignedInteger-Device",
+                       "sourceName":  "Uint8",
+                       "origin":  1775569097973195800,
+                       "readings":  [
+                                        {
+                                            "origin":  1775569097973195800,
+                                            "deviceName":  "Random-UnsignedInteger-Device",
+                                            "resourceName":  "Uint8",
+                                            "profileName":  "Random-UnsignedInteger-Device",
+                                            "valueType":  "Uint8",
+                                            "value":  "65"
+                                        }
+                                    ]
+                   }
+               ]
+}

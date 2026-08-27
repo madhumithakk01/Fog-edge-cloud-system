@@ -1,0 +1,27 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:17:37.0748582+05:30",
+    "targetContainer":  "edgex-core-keeper",
+    "timeoutSeconds":  120,
+    "baselineHealthy":  {
+                            "core-metadata":  true,
+                            "core-data":  true,
+                            "core-command":  true
+                        },
+    "results":  [
+                    {
+                        "service":  "core-data",
+                        "recovered":  true,
+                        "recoverySeconds":  2.13
+                    },
+                    {
+                        "service":  "core-metadata",
+                        "recovered":  true,
+                        "recoverySeconds":  2.13
+                    },
+                    {
+                        "service":  "core-command",
+                        "recovered":  true,
+                        "recoverySeconds":  2.13
+                    }
+                ]
+}

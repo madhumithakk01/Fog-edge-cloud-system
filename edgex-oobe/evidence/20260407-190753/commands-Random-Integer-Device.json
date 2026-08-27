@@ -1,0 +1,242 @@
+﻿{
+    "apiVersion":  "v3",
+    "statusCode":  200,
+    "deviceCoreCommand":  {
+                              "deviceName":  "Random-Integer-Device",
+                              "profileName":  "Random-Integer-Device",
+                              "coreCommands":  [
+                                                   {
+                                                       "name":  "Int16Array",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int16Array",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int16Array",
+                                                                              "valueType":  "Int16Array"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt16Value",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt16Value",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int16",
+                                                                              "valueType":  "Int16"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int16",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt32Value",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt32Value",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int32",
+                                                                              "valueType":  "Int32"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int32",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "Int32",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int32",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int32",
+                                                                              "valueType":  "Int32"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "Int64",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int64",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int64",
+                                                                              "valueType":  "Int64"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "Int32Array",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int32Array",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int32Array",
+                                                                              "valueType":  "Int32Array"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt8Value",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt8Value",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int8",
+                                                                              "valueType":  "Int8"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int8",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt64Value",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt64Value",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int64",
+                                                                              "valueType":  "Int64"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int64",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt32ArrayValue",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt32ArrayValue",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int32Array",
+                                                                              "valueType":  "Int32Array"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int32Array",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "Int16",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int16",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int16",
+                                                                              "valueType":  "Int16"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt8ArrayValue",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt8ArrayValue",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int8Array",
+                                                                              "valueType":  "Int8Array"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int8Array",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt16ArrayValue",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt16ArrayValue",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int16Array",
+                                                                              "valueType":  "Int16Array"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int16Array",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "WriteInt64ArrayValue",
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/WriteInt64ArrayValue",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int64Array",
+                                                                              "valueType":  "Int64Array"
+                                                                          },
+                                                                          {
+                                                                              "resourceName":  "EnableRandomization_Int64Array",
+                                                                              "valueType":  "Bool"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "Int8",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int8",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int8",
+                                                                              "valueType":  "Int8"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "Int64Array",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int64Array",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int64Array",
+                                                                              "valueType":  "Int64Array"
+                                                                          }
+                                                                      ]
+                                                   },
+                                                   {
+                                                       "name":  "Int8Array",
+                                                       "get":  true,
+                                                       "set":  true,
+                                                       "path":  "/api/v3/device/name/Random-Integer-Device/Int8Array",
+                                                       "url":  "http://edgex-core-command:59882",
+                                                       "parameters":  [
+                                                                          {
+                                                                              "resourceName":  "Int8Array",
+                                                                              "valueType":  "Int8Array"
+                                                                          }
+                                                                      ]
+                                                   }
+                                               ]
+                          }
+}

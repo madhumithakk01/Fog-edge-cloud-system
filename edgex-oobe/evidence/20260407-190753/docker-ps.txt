@@ -1,0 +1,15 @@
+﻿NAMES                                   STATUS          PORTS
+edgex-device-rest                       Up 44 minutes   127.0.0.1:59986->59986/tcp
+edgex-device-virtual                    Up 44 minutes   127.0.0.1:59900->59900/tcp
+edgex-support-scheduler                 Up 44 minutes   127.0.0.1:59863->59863/tcp
+edgex-core-data                         Up 44 minutes   127.0.0.1:59880->59880/tcp
+edgex-app-rules-engine                  Up 44 minutes   127.0.0.1:59701->59701/tcp
+edgex-support-notifications             Up 44 minutes   127.0.0.1:59860->59860/tcp
+edgex-core-command                      Up 44 minutes   127.0.0.1:59882->59882/tcp
+edgex-core-common-config-bootstrapper   Up 44 minutes   
+edgex-core-metadata                     Up 44 minutes   127.0.0.1:59881->59881/tcp
+edgex-kuiper                            Up 44 minutes   127.0.0.1:59720->59720/tcp
+edgex-core-keeper                       Up 44 minutes   127.0.0.1:59890->59890/tcp
+edgex-postgres                          Up 45 minutes   127.0.0.1:5432->5432/tcp
+edgex-mqtt-broker                       Up 45 minutes   127.0.0.1:1883->1883/tcp
+edgex-ui-go                             Up 45 minutes   0.0.0.0:4000->4000/tcp, [::]:4000->4000/tcp

@@ -1,0 +1,181 @@
+services:
+  healthcare-patient-simulator-edge1:
+    build:
+      context: ./edge
+      dockerfile: Dockerfile.simulator
+    container_name: healthcare-patient-simulator-edge1
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_EDGE: healthcare/edge/processed
+      EDGE_NODE_ID: "edge-1"
+      PATIENT_COUNT: "12"
+      PUBLISH_INTERVAL_SEC: "0.5"
+    networks:
+      - edgex-network
+    restart: unless-stopped
+
+  healthcare-patient-simulator-edge2:
+    build:
+      context: ./edge
+      dockerfile: Dockerfile.simulator
+    container_name: healthcare-patient-simulator-edge2
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_EDGE: healthcare/edge/processed
+      EDGE_NODE_ID: "edge-2"
+      PATIENT_COUNT: "12"
+      PUBLISH_INTERVAL_SEC: "0.5"
+    networks:
+      - edgex-network
+    restart: unless-stopped
+
+  healthcare-patient-simulator-edge3:
+    build:
+      context: ./edge
+      dockerfile: Dockerfile.simulator
+    container_name: healthcare-patient-simulator-edge3
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_EDGE: healthcare/edge/processed
+      EDGE_NODE_ID: "edge-3"
+      PATIENT_COUNT: "12"
+      PUBLISH_INTERVAL_SEC: "0.5"
+    networks:
+      - edgex-network
+    restart: unless-stopped
+
+  healthcare-patient-simulator-edge4:
+    build:
+      context: ./edge
+      dockerfile: Dockerfile.simulator
+    container_name: healthcare-patient-simulator-edge4
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_EDGE: healthcare/edge/processed
+      EDGE_NODE_ID: "edge-4"
+      PATIENT_COUNT: "12"
+      PUBLISH_INTERVAL_SEC: "0.5"
+    networks:
+      - edgex-network
+    restart: unless-stopped
+
+  healthcare-patient-simulator-edge5:
+    build:
+      context: ./edge
+      dockerfile: Dockerfile.simulator
+    container_name: healthcare-patient-simulator-edge5
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_EDGE: healthcare/edge/processed
+      EDGE_NODE_ID: "edge-5"
+      PATIENT_COUNT: "12"
+      PUBLISH_INTERVAL_SEC: "0.5"
+    networks:
+      - edgex-network
+    restart: unless-stopped
+
+  healthcare-edge:
+    build:
+      context: ./edge
+    container_name: healthcare-edge
+    environment:
+      EDGEX_EVENTS_URL: http://edgex-core-data:59880/api/v3/event/all?limit=30
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_EDGE: healthcare/edge/processed
+      POLL_SECONDS: "1.0"
+    networks:
+      - edgex-network
+    restart: unless-stopped
+
+  healthcare-fog1:
+    build:
+      context: ./fog
+    container_name: healthcare-fog1
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_IN: healthcare/edge/processed
+      MQTT_TOPIC_OUT: healthcare/fog/fog-1/aggregated
+      FOG_NODE_ID: "fog-1"
+      EDGE_FILTER: "edge-1,edge-2,edge-3"
+      WINDOW_SIZE: "30"
+    networks:
+      - edgex-network
+    depends_on:
+      - healthcare-edge
+      - healthcare-patient-simulator-edge1
+      - healthcare-patient-simulator-edge2
+      - healthcare-patient-simulator-edge3
+      - healthcare-patient-simulator-edge4
+      - healthcare-patient-simulator-edge5
+    restart: unless-stopped
+
+  healthcare-fog2:
+    build:
+      context: ./fog
+    container_name: healthcare-fog2
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_IN: healthcare/edge/processed
+      MQTT_TOPIC_OUT: healthcare/fog/fog-2/aggregated
+      FOG_NODE_ID: "fog-2"
+      EDGE_FILTER: "edge-4,edge-5"
+      WINDOW_SIZE: "30"
+    networks:
+      - edgex-network
+    depends_on:
+      - healthcare-edge
+      - healthcare-patient-simulator-edge1
+      - healthcare-patient-simulator-edge2
+      - healthcare-patient-simulator-edge3
+      - healthcare-patient-simulator-edge4
+      - healthcare-patient-simulator-edge5
+    restart: unless-stopped
+
+  healthcare-cloud:
+    build:
+      context: ./cloud
+    container_name: healthcare-cloud
+    environment:
+      MQTT_BROKER: edgex-mqtt-broker
+      MQTT_PORT: "1883"
+      MQTT_TOPIC_IN: healthcare/fog/+/aggregated
+      OUTPUT_XLSX: /data/healthcare_metrics.xlsx
+      FLUSH_INTERVAL_SEC: "10"
+    volumes:
+      - ./metrics:/data
+    networks:
+      - edgex-network
+    depends_on:
+      - healthcare-fog1
+      - healthcare-fog2
+    restart: unless-stopped
+
+  healthcare-cloud-ml:
+    build:
+      context: ./cloud
+      dockerfile: Dockerfile.ml
+    container_name: healthcare-cloud-ml
+    environment:
+      METRICS_XLSX: /data/healthcare_metrics.xlsx
+      TRAIN_INTERVAL_SEC: "20"
+      MIN_ROWS: "10"
+    volumes:
+      - ./metrics:/data
+    networks:
+      - edgex-network
+    depends_on:
+      - healthcare-cloud
+    restart: unless-stopped
+
+networks:
+  edgex-network:
+    external: true
+    name: edgex_edgex-network

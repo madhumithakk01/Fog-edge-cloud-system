@@ -1,0 +1,82 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:31:46.4318594+05:30",
+    "iterations":  8,
+    "endpoints":  [
+                      {
+                          "name":  "core-data-ping",
+                          "url":  "http://localhost:59880/api/v3/ping",
+                          "iterations":  8,
+                          "avgMs":  10.36,
+                          "steadyStateAvgMs":  8.47,
+                          "minMs":  2.02,
+                          "maxMs":  30.06,
+                          "samplesMs":  [
+                                            27.89,
+                                            7.59,
+                                            8.45,
+                                            2.17,
+                                            2.02,
+                                            2.12,
+                                            2.62,
+                                            30.06
+                                        ]
+                      },
+                      {
+                          "name":  "core-metadata-ping",
+                          "url":  "http://localhost:59881/api/v3/ping",
+                          "iterations":  8,
+                          "avgMs":  2.76,
+                          "steadyStateAvgMs":  2.69,
+                          "minMs":  2.34,
+                          "maxMs":  3.6,
+                          "samplesMs":  [
+                                            2.34,
+                                            3.12,
+                                            2.53,
+                                            2.8,
+                                            2.92,
+                                            2.36,
+                                            2.42,
+                                            3.6
+                                        ]
+                      },
+                      {
+                          "name":  "core-command-ping",
+                          "url":  "http://localhost:59882/api/v3/ping",
+                          "iterations":  8,
+                          "avgMs":  3.18,
+                          "steadyStateAvgMs":  2.35,
+                          "minMs":  1.82,
+                          "maxMs":  9.55,
+                          "samplesMs":  [
+                                            2.57,
+                                            2.21,
+                                            2.63,
+                                            2.02,
+                                            2.48,
+                                            9.55,
+                                            1.82,
+                                            2.18
+                                        ]
+                      },
+                      {
+                          "name":  "event-all-limit5",
+                          "url":  "http://localhost:59880/api/v3/event/all?limit=5",
+                          "iterations":  8,
+                          "avgMs":  8.85,
+                          "steadyStateAvgMs":  7.6,
+                          "minMs":  5.8,
+                          "maxMs":  19.44,
+                          "samplesMs":  [
+                                            19.44,
+                                            8.28,
+                                            7.81,
+                                            7.35,
+                                            7.29,
+                                            5.8,
+                                            8.78,
+                                            6.07
+                                        ]
+                      }
+                  ]
+}

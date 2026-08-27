@@ -1,0 +1,23 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:33:56.1630658+05:30",
+    "timeoutSeconds":  300,
+    "allCoreReady":  true,
+    "overallReadinessSeconds":  21.47,
+    "perService":  [
+                       {
+                           "service":  "core-data",
+                           "ready":  true,
+                           "readinessSeconds":  21.47
+                       },
+                       {
+                           "service":  "core-metadata",
+                           "ready":  true,
+                           "readinessSeconds":  17.4
+                       },
+                       {
+                           "service":  "core-command",
+                           "ready":  true,
+                           "readinessSeconds":  19.45
+                       }
+                   ]
+}

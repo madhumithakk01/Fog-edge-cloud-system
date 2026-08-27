@@ -1,0 +1,17 @@
+﻿{
+    "core-data":  {
+                      "apiVersion":  "v3",
+                      "timestamp":  "Tue Apr  7 13:34:20 UTC 2026",
+                      "serviceName":  "core-data"
+                  },
+    "core-metadata":  {
+                          "apiVersion":  "v3",
+                          "timestamp":  "Tue Apr  7 13:34:22 UTC 2026",
+                          "serviceName":  "core-metadata"
+                      },
+    "core-command":  {
+                         "apiVersion":  "v3",
+                         "timestamp":  "Tue Apr  7 13:34:24 UTC 2026",
+                         "serviceName":  "core-command"
+                     }
+}

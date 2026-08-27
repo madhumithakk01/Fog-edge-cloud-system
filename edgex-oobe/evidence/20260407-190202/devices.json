@@ -1,0 +1,371 @@
+﻿{
+    "apiVersion":  "v3",
+    "statusCode":  200,
+    "totalCount":  10,
+    "devices":  [
+                    {
+                        "created":  1775566395434,
+                        "modified":  1775566395434,
+                        "id":  "4ff22e2f-9b43-4cc6-b16b-17f7ce659010",
+                        "name":  "sample-json",
+                        "description":  "RESTful Device that sends in JSON data",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "rest",
+                                       "json"
+                                   ],
+                        "serviceName":  "device-rest",
+                        "profileName":  "sample-json",
+                        "protocols":  {
+                                          "other":  {
+
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566395480,
+                        "modified":  1775566395480,
+                        "id":  "c24854ca-10ef-458f-9265-e05bca68e072",
+                        "name":  "sample-image",
+                        "description":  "RESTful Device that sends in binary image data",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "rest",
+                                       "binary",
+                                       "image"
+                                   ],
+                        "serviceName":  "device-rest",
+                        "profileName":  "sample-image",
+                        "protocols":  {
+                                          "other":  {
+
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566395528,
+                        "modified":  1775566395528,
+                        "id":  "b744fdd4-5288-4300-89c4-83dcba5e742b",
+                        "name":  "sample-numeric",
+                        "description":  "RESTful Device that sends in numeric data",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "rest",
+                                       "numeric",
+                                       "float",
+                                       "int"
+                                   ],
+                        "serviceName":  "device-rest",
+                        "profileName":  "sample-numeric",
+                        "protocols":  {
+                                          "other":  {
+
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566395576,
+                        "modified":  1775566395576,
+                        "id":  "c72df064-5be6-4a4c-a827-ff76a3b89b83",
+                        "name":  "2way-rest-device",
+                        "description":  "RESTful Device that sends data",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "rest",
+                                       "2way-rest-device"
+                                   ],
+                        "serviceName":  "device-rest",
+                        "profileName":  "sample-2way-rest-device",
+                        "protocols":  {
+                                          "REST":  {
+                                                       "Host":  "127.0.0.1",
+                                                       "Path":  "api",
+                                                       "Port":  "5000"
+                                                   }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566396088,
+                        "modified":  1775566396088,
+                        "id":  "3cefeeca-cd00-44b0-ac2f-40ff3139ad30",
+                        "name":  "Random-Boolean-Device",
+                        "description":  "Example of Device Virtual",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "device-virtual-example"
+                                   ],
+                        "serviceName":  "device-virtual",
+                        "profileName":  "Random-Boolean-Device",
+                        "autoEvents":  [
+                                           {
+                                               "interval":  "10s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Bool",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           }
+                                       ],
+                        "protocols":  {
+                                          "other":  {
+                                                        "Address":  "device-virtual-bool-01",
+                                                        "Port":  300
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566396132,
+                        "modified":  1775566396132,
+                        "id":  "c872b0ed-4528-4b66-b0b5-81b3f0855a3f",
+                        "name":  "Random-Integer-Device",
+                        "description":  "Example of Device Virtual",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "device-virtual-example"
+                                   ],
+                        "serviceName":  "device-virtual",
+                        "profileName":  "Random-Integer-Device",
+                        "autoEvents":  [
+                                           {
+                                               "interval":  "15s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Int8",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           },
+                                           {
+                                               "interval":  "15s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Int16",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           },
+                                           {
+                                               "interval":  "15s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Int32",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           },
+                                           {
+                                               "interval":  "15s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Int64",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           }
+                                       ],
+                        "protocols":  {
+                                          "other":  {
+                                                        "Address":  "device-virtual-int-01",
+                                                        "Protocol":  300
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566396180,
+                        "modified":  1775566396180,
+                        "id":  "b791ef00-ca59-4132-86fc-521d4f5b987e",
+                        "name":  "Random-UnsignedInteger-Device",
+                        "description":  "Example of Device Virtual",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "device-virtual-example"
+                                   ],
+                        "serviceName":  "device-virtual",
+                        "profileName":  "Random-UnsignedInteger-Device",
+                        "autoEvents":  [
+                                           {
+                                               "interval":  "20s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Uint8",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           },
+                                           {
+                                               "interval":  "20s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Uint16",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           },
+                                           {
+                                               "interval":  "20s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Uint32",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           },
+                                           {
+                                               "interval":  "20s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Uint64",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           }
+                                       ],
+                        "protocols":  {
+                                          "other":  {
+                                                        "Address":  "device-virtual-uint-01",
+                                                        "Protocol":  300
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566396229,
+                        "modified":  1775566396229,
+                        "id":  "1333b733-e0d3-465a-81da-1f75ce5c12a4",
+                        "name":  "Random-Float-Device",
+                        "description":  "Example of Device Virtual",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "device-virtual-example"
+                                   ],
+                        "serviceName":  "device-virtual",
+                        "profileName":  "Random-Float-Device",
+                        "autoEvents":  [
+                                           {
+                                               "interval":  "30s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Float32",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           },
+                                           {
+                                               "interval":  "30s",
+                                               "onChange":  false,
+                                               "onChangeThreshold":  0,
+                                               "sourceName":  "Float64",
+                                               "retention":  {
+                                                                 "maxCap":  0,
+                                                                 "minCap":  0,
+                                                                 "duration":  ""
+                                                             }
+                                           }
+                                       ],
+                        "protocols":  {
+                                          "other":  {
+                                                        "Address":  "device-virtual-float-01",
+                                                        "Protocol":  300
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566396276,
+                        "modified":  1775566396276,
+                        "id":  "72446015-76c9-45c0-bda0-03e7d288eb42",
+                        "name":  "Random-Binary-Device",
+                        "description":  "Example of Device Virtual",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "device-virtual-example"
+                                   ],
+                        "serviceName":  "device-virtual",
+                        "profileName":  "Random-Binary-Device",
+                        "protocols":  {
+                                          "other":  {
+                                                        "Address":  "device-virtual-binary-01",
+                                                        "Port":  300
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    },
+                    {
+                        "created":  1775566396344,
+                        "modified":  1775566396344,
+                        "id":  "8b2d9577-5b36-4ce3-8c0f-f8e8f719c463",
+                        "name":  "Fixed-Object-Device",
+                        "description":  "Example of Device Virtual",
+                        "adminState":  "UNLOCKED",
+                        "operatingState":  "UP",
+                        "labels":  [
+                                       "device-virtual-example"
+                                   ],
+                        "serviceName":  "device-virtual",
+                        "profileName":  "Fixed-Object-Device",
+                        "protocols":  {
+                                          "other":  {
+                                                        "Address":  "device-virtual-object-01",
+                                                        "Port":  300
+                                                    }
+                                      },
+                        "properties":  {
+
+                                       }
+                    }
+                ]
+}

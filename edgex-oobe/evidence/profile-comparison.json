@@ -1,0 +1,59 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:13:04.0033059+05:30",
+    "counts":  {
+                   "common":  14,
+                   "noSecty":  14,
+                   "default":  20,
+                   "onlyNoSecty":  0,
+                   "onlyDefault":  6
+               },
+    "defaultServices":  [
+                            "security-bootstrapper",
+                            "secret-store",
+                            "security-secretstore-setup",
+                            "nginx",
+                            "database",
+                            "mqtt-broker",
+                            "rules-engine",
+                            "core-keeper",
+                            "core-common-config-bootstrapper",
+                            "security-proxy-auth",
+                            "security-proxy-setup",
+                            "core-metadata",
+                            "app-rules-engine",
+                            "core-data",
+                            "device-rest",
+                            "core-command",
+                            "support-notifications",
+                            "support-scheduler",
+                            "ui",
+                            "device-virtual"
+                        ],
+    "noSectyServices":  [
+                            "database",
+                            "core-keeper",
+                            "core-common-config-bootstrapper",
+                            "core-data",
+                            "core-metadata",
+                            "device-virtual",
+                            "mqtt-broker",
+                            "support-scheduler",
+                            "core-command",
+                            "device-rest",
+                            "rules-engine",
+                            "support-notifications",
+                            "ui",
+                            "app-rules-engine"
+                        ],
+    "onlyInDefault":  [
+                          "security-bootstrapper",
+                          "secret-store",
+                          "security-secretstore-setup",
+                          "nginx",
+                          "security-proxy-auth",
+                          "security-proxy-setup"
+                      ],
+    "onlyInNoSecty":  [
+
+                      ]
+}

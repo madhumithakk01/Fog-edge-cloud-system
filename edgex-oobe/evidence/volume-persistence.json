@@ -1,0 +1,10 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:38:19.4309835+05:30",
+    "deviceName":  "Random-Integer-Device",
+    "markerValue":  709975,
+    "writeBeforeStatus":  200,
+    "readBeforeValue":  709975,
+    "readAfterValue":  668088299,
+    "persistedAcrossRecreate":  false,
+    "notes":  "Compose down/up executed without explicit volume removal."
+}

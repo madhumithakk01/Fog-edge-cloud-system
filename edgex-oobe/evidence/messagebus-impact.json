@@ -1,0 +1,11 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:21:52.5541296+05:30",
+    "brokerContainer":  "edgex-mqtt-broker",
+    "appContainer":  "edgex-app-rules-engine",
+    "appHealthUrl":  "http://localhost:59701/api/v3/ping",
+    "timeoutSeconds":  120,
+    "recovered":  true,
+    "recoveredByHealthPing":  true,
+    "recoverySeconds":  3.59,
+    "observedLogLine":  "Recovered via app health endpoint: http://localhost:59701/api/v3/ping"
+}

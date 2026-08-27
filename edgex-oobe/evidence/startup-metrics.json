@@ -1,0 +1,10 @@
+﻿{
+    "startedAt":  "2026-04-07T19:31:40.8308095+05:30",
+    "checkedAt":  "2026-04-07T19:31:49.1007481+05:30",
+    "allCoreReady":  true,
+    "coreDataReady":  true,
+    "coreMetadataReady":  true,
+    "coreCommandReady":  true,
+    "readinessSeconds":  8.27,
+    "runningContainerCount":  14
+}

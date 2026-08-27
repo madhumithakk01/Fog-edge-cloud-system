@@ -1,0 +1,8 @@
+﻿{
+    "generatedAt":  "2026-04-11T10:08:59.8118903+05:30",
+    "containerName":  "mytb-monolith",
+    "preHealthy":  true,
+    "recovered":  true,
+    "recoverySeconds":  48.78,
+    "restartCount":  0
+}

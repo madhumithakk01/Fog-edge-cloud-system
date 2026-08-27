@@ -1,0 +1,12 @@
+﻿Metric,EdgeX,Monolithic,Notes
+Warm readiness time (s),8.27,1.68,Single-run warm readiness
+Restart repeatability avg (s),7.5,92.39,3 restart cycles
+API/UI latency avg (ms),5.28,110.35,EdgeX steady-state API avg vs monolithic /login avg
+Recovery after restart (s),7.5,98.23,EdgeX service-level avg vs monolithic full-app restart
+Runtime memory footprint (MiB),114.16,1489.92,EdgeX aggregate (7 key services) vs monolithic single container
+Runtime CPU snapshot (%),0.37,15.62,Point-in-time docker stats snapshot
+,,,
+,,,
+,,,
+,,,
+a,,,

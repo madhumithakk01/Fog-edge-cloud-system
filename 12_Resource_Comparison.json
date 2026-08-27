@@ -1,0 +1,50 @@
+﻿{
+    "generatedAt":  "2026-04-07T23:02:47.2975466+05:30",
+    "edgexAggregate":  {
+                           "services":  [
+                                            {
+                                                "cpuPercent":  0.02,
+                                                "name":  "edgex-core-data",
+                                                "memMiB":  11.53
+                                            },
+                                            {
+                                                "cpuPercent":  0,
+                                                "name":  "edgex-core-metadata",
+                                                "memMiB":  10.13
+                                            },
+                                            {
+                                                "cpuPercent":  0,
+                                                "name":  "edgex-core-command",
+                                                "memMiB":  9.312
+                                            },
+                                            {
+                                                "cpuPercent":  0.03,
+                                                "name":  "edgex-app-rules-engine",
+                                                "memMiB":  13.3
+                                            },
+                                            {
+                                                "cpuPercent":  0.15,
+                                                "name":  "edgex-device-virtual",
+                                                "memMiB":  12.18
+                                            },
+                                            {
+                                                "cpuPercent":  0.11,
+                                                "name":  "edgex-postgres",
+                                                "memMiB":  53.78
+                                            },
+                                            {
+                                                "cpuPercent":  0.06,
+                                                "name":  "edgex-mqtt-broker",
+                                                "memMiB":  3.926
+                                            }
+                                        ],
+                           "serviceCount":  7,
+                           "memMiBSum":  114.16,
+                           "cpuPercentSum":  0.37
+                       },
+    "monolithic":  {
+                       "cpuPercent":  15.62,
+                       "name":  "mytb-monolith",
+                       "memMiB":  1489.92
+                   }
+}

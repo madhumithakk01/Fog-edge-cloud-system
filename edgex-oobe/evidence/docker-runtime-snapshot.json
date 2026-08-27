@@ -1,0 +1,204 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:34:49.2936965+05:30",
+    "containerCount":  14,
+    "stats":  [
+                  {
+                      "name":  "edgex-device-virtual",
+                      "cpuPercent":  "0.17%",
+                      "memUsage":  "11.69MiB / 7.708GiB",
+                      "netIO":  "89.7kB / 74.1kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-device-rest",
+                      "cpuPercent":  "0.17%",
+                      "memUsage":  "10.93MiB / 7.708GiB",
+                      "netIO":  "66.4kB / 35.6kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-app-rules-engine",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "11.33MiB / 7.708GiB",
+                      "netIO":  "70.4kB / 45.1kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-support-scheduler",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "10.43MiB / 7.708GiB",
+                      "netIO":  "40.3kB / 26.1kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-core-command",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "9.039MiB / 7.708GiB",
+                      "netIO":  "47.8kB / 32.1kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-support-notifications",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "10.62MiB / 7.708GiB",
+                      "netIO":  "42.9kB / 28.9kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-core-data",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "11.11MiB / 7.708GiB",
+                      "netIO":  "97.7kB / 74.5kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-core-metadata",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "11.43MiB / 7.708GiB",
+                      "netIO":  "169kB / 171kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-core-common-config-bootstrapper",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "444KiB / 7.708GiB",
+                      "netIO":  "79.6kB / 81.8kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-kuiper",
+                      "cpuPercent":  "0.14%",
+                      "memUsage":  "9.504MiB / 7.708GiB",
+                      "netIO":  "4.64kB / 863B",
+                      "blockIO":  "0B / 20.5kB"
+                  },
+                  {
+                      "name":  "edgex-core-keeper",
+                      "cpuPercent":  "0.05%",
+                      "memUsage":  "12.48MiB / 7.708GiB",
+                      "netIO":  "521kB / 751kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-postgres",
+                      "cpuPercent":  "0.03%",
+                      "memUsage":  "58.97MiB / 7.708GiB",
+                      "netIO":  "387kB / 370kB",
+                      "blockIO":  "0B / 58.7MB"
+                  },
+                  {
+                      "name":  "edgex-mqtt-broker",
+                      "cpuPercent":  "0.05%",
+                      "memUsage":  "1.238MiB / 7.708GiB",
+                      "netIO":  "216kB / 102kB",
+                      "blockIO":  "0B / 0B"
+                  },
+                  {
+                      "name":  "edgex-ui-go",
+                      "cpuPercent":  "0.00%",
+                      "memUsage":  "5.145MiB / 7.708GiB",
+                      "netIO":  "4.73kB / 126B",
+                      "blockIO":  "12.3kB / 0B"
+                  }
+              ],
+    "states":  [
+                   {
+                       "name":  "edgex-device-virtual",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:46.343952096Z"
+                   },
+                   {
+                       "name":  "edgex-device-rest",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:46.326988074Z"
+                   },
+                   {
+                       "name":  "edgex-app-rules-engine",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:43.073579942Z"
+                   },
+                   {
+                       "name":  "edgex-support-scheduler",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:42.895944385Z"
+                   },
+                   {
+                       "name":  "edgex-core-command",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:43.120292011Z"
+                   },
+                   {
+                       "name":  "edgex-support-notifications",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:43.10680203Z"
+                   },
+                   {
+                       "name":  "edgex-core-data",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:43.097736668Z"
+                   },
+                   {
+                       "name":  "edgex-core-metadata",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:39.875347396Z"
+                   },
+                   {
+                       "name":  "edgex-core-common-config-bootstrapper",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:39.965012894Z"
+                   },
+                   {
+                       "name":  "edgex-kuiper",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:39.16785406Z"
+                   },
+                   {
+                       "name":  "edgex-core-keeper",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:38.850345886Z"
+                   },
+                   {
+                       "name":  "edgex-postgres",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:37.683926019Z"
+                   },
+                   {
+                       "name":  "edgex-mqtt-broker",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:37.669573555Z"
+                   },
+                   {
+                       "name":  "edgex-ui-go",
+                       "running":  true,
+                       "status":  "running",
+                       "restartCount":  0,
+                       "startedAt":  "2026-04-07T14:03:37.653101807Z"
+                   }
+               ]
+}

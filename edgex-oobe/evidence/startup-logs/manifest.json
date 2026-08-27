@@ -1,0 +1,14 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:14:11.3421001+05:30",
+    "logTailLines":  120,
+    "containers":  [
+                       "edgex-core-keeper",
+                       "edgex-core-common-config-bootstrapper",
+                       "edgex-core-metadata",
+                       "edgex-core-data",
+                       "edgex-core-command",
+                       "edgex-device-virtual",
+                       "edgex-app-rules-engine"
+                   ],
+    "outputDir":  "D:\\Madhu\\SEM6\\FOG AND EDGE COMPUTING\\Project\\edgex-oobe\\evidence\\startup-logs"
+}

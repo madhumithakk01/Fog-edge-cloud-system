@@ -1,0 +1,9 @@
+﻿{
+    "generatedAt":  "2026-04-07T19:16:08.7083678+05:30",
+    "targetContainer":  "edgex-core-data",
+    "healthUrl":  "http://localhost:59880/api/v3/ping",
+    "preHealthy":  true,
+    "recovered":  true,
+    "recoverySeconds":  4.82,
+    "timeoutSeconds":  120
+}

@@ -1,0 +1,30 @@
+﻿{
+    "generatedAt":  "2026-04-07T23:00:27.8786546+05:30",
+    "cycles":  3,
+    "edgex":  {
+                  "samplesSeconds":  [
+                                         8.38,
+                                         6.92,
+                                         7.2
+                                     ],
+                  "stats":  {
+                                "min":  6.92,
+                                "max":  8.38,
+                                "count":  3,
+                                "avg":  7.5
+                            }
+              },
+    "monolithic":  {
+                       "samplesSeconds":  [
+                                              102.78,
+                                              87.12,
+                                              87.26
+                                          ],
+                       "stats":  {
+                                     "min":  87.12,
+                                     "max":  102.78,
+                                     "count":  3,
+                                     "avg":  92.39
+                                 }
+                   }
+}
